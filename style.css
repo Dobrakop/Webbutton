@@ -1,0 +1,267 @@
+
+/* Загальні налаштування */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eef3f7;
+    color: #263238;
+    line-height: 1.7;
+}
+
+/* Шапка сайту */
+
+header {
+    background: linear-gradient(120deg, #173b57, #168aad);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+/* Меню навігації */
+
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 9px 15px;
+    margin: 5px;
+    border: 1px solid white;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: white;
+    color: #173b57;
+}
+
+/* Основний вміст */
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    scroll-margin-top: 15px;
+}
+
+h2 {
+    color: #126782;
+    border-bottom: 2px solid #d8edf3;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #24566b;
+}
+
+a {
+    color: #087e9b;
+}
+
+/* Зміст роботи */
+
+.contents {
+    background-color: #dff1f7;
+    padding: 20px 25px;
+    border-left: 5px solid #168aad;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.contents a {
+    color: #126782;
+}
+
+/* Список посилань */
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.links a {
+    width: fit-content;
+    text-decoration: none;
+    border-bottom: 1px dashed #168aad;
+}
+
+.links a:hover {
+    color: #c05a35;
+}
+
+.note {
+    background-color: #fff4d5;
+    padding: 12px;
+    border-left: 4px solid orange;
+}
+
+/* Моя власна кнопка */
+
+.my-button {
+    background-color: #168aad;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.my-button:hover {
+    background-color: #105d78;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+/* Кнопка-посилання */
+
+.link-button {
+    display: inline-block;
+    background-color: #286f9e;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.link-button:hover {
+    background-color: #174968;
+    color: white;
+}
+
+/* Кнопка з градієнтом */
+
+.gradient-button {
+    display: inline-block;
+    background: linear-gradient(120deg, #7b2ff7, #f107a3);
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    box-shadow: 0 5px 12px rgba(123,47,247,0.3);
+    transition: 0.3s;
+}
+
+.gradient-button:hover {
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Готова кнопка Bootstrap */
+
+.bootstrap-button {
+    display: inline-block;
+    background-color: #0d6efd;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: 1px solid #0d6efd;
+    transition: 0.3s;
+}
+
+.bootstrap-button:hover {
+    background-color: #084298;
+    color: white;
+}
+
+/* Кнопка JavaScript */
+
+.js-button {
+    background-color: #e28b32;
+    color: white;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.js-button:hover {
+    background-color: #b96719;
+}
+
+/* Текст після натискання */
+
+#message,
+#result {
+    background-color: #eaf6f9;
+    color: #24566b;
+    padding: 12px;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+/* Нижня кнопка */
+
+.bottom {
+    text-align: center;
+    margin: 30px;
+}
+
+/* Підвал */
+
+footer {
+    background-color: #173b57;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Для телефонів */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: block;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    main {
+        width: 94%;
+    }
+}
